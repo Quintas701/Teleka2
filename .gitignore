@@ -1,0 +1,35 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+__pycache__/
+*.pyc
+.env
+*.sqlite3
+/staticfiles/
+/media/
+
+
+
+# Ignore node modules
+node_modules/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# Logs
+*.log
+
+# Django / React build artifacts
+/staticfiles/
+/media/
+/build/
+/dist/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,10 @@
+Django
+gunicorn
+daphne
+whitenoise
+dj-database-url
+psycopg2-binary
+channels
+channels-redis
+djangorestframework
+django-cors-headers

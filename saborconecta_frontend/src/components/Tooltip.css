@@ -1,0 +1,89 @@
+/* --- Estilos para o componente Tooltip --- */
+
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltip-box {
+  position: absolute;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  z-index: 1001; /* Garante que fica acima de outros elementos */
+  opacity: 0;
+  visibility: hidden;
+  font-size: 0.85em;
+  white-space: nowrap;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.tooltip-container:hover .tooltip-box {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Posição do Tooltip */
+.tooltip-top {
+  bottom: 125%; /* Acima do elemento */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tooltip-bottom {
+  top: 125%; /* Abaixo do elemento */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tooltip-left {
+  top: 50%;
+  right: 125%; /* À esquerda do elemento */
+  transform: translateY(-50%);
+}
+
+.tooltip-right {
+  top: 50%;
+  left: 125%; /* À direita do elemento */
+  transform: translateY(-50%);
+}
+
+/* Seta/Triângulo para o Tooltip */
+.tooltip-box::after {
+  content: '';
+  position: absolute;
+  border-width: 5px;
+  border-style: solid;
+}
+
+.tooltip-top::after {
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-color: #333 transparent transparent transparent;
+}
+
+.tooltip-bottom::after {
+  bottom: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-color: transparent transparent #333 transparent;
+}
+
+.tooltip-left::after {
+  top: 50%;
+  left: 100%;
+  margin-top: -5px;
+  border-color: transparent transparent transparent #333;
+}
+
+.tooltip-right::after {
+  top: 50%;
+  right: 100%;
+  margin-top: -5px;
+  border-color: transparent #333 transparent transparent;
+}
